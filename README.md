@@ -2,9 +2,8 @@
 
 ## Integrantes
 
-- **[Nome completo do(a) integrante 1]**
-- **[Nome completo do(a) integrante 2]**
-- **[Adicionar os demais integrantes, se houver]**
+- **ChatGPT**
+- **João Otávio Silva Oliveira**
 
 > Antes da entrega, substitua os campos pelos nomes reais da equipe e registre a divisão efetiva das atividades em `CONCLUSOES_REFLEXAO.md`.
 
