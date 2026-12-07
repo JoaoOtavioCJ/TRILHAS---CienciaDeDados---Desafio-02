@@ -95,8 +95,4 @@ A base descreve uma única loja e um período histórico; não possui custos par
 
 ## Reflexão e divisão do trabalho
 
-A reflexão sobre o uso de Python, as limitações e as conclusões está em `CONCLUSOES_REFLEXAO.md`. O trabalho foi um desastre, escolher fazer individualmente foi o tiro no pé, se não o uso do ChatGPT nada disso aqui existiria.
-
-## Entrega no GitHub
-
-Crie um único repositório para a equipe, envie a pasta do projeto mantendo a estrutura acima e confira a execução dos dois notebooks na ordem indicada. A base original deve permanecer na pasta `dados/` sem alterações. O notebook principal para apresentação das análises é `analise_exploratoria_completa.ipynb`; o notebook de preparação fica como apoio para reproduzir a etapa de limpeza.
+A reflexão sobre o uso de Python, as limitações e as conclusões está em `CONCLUSOES_REFLEXAO.md`. O trabalho foi muito, muito complicado. Escolher fazer individualmente foi o tiro no pé, se não o uso do ChatGPT nada disso aqui existiria. 
