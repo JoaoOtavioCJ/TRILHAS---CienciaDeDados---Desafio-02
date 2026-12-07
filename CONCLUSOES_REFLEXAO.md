@@ -100,3 +100,7 @@ O uso de Python tornou o processo mais reproduzível e adequado ao volume e às 
 Outra vantagem foi reunir em um fluxo documentado a preparação, os cálculos, as visualizações e o teste de hipótese. Ao alterar uma regra ou atualizar os dados, o código pode ser executado novamente, reduzindo a dependência de operações manuais e facilitando a conferência dos resultados. Bibliotecas como Matplotlib e SciPy também permitiram produzir gráficos e executar o teste de Mann–Whitney no mesmo ambiente.
 
 Planilhas continuam sendo úteis para inspeções rápidas e conferências pontuais, mas, neste desafio, o Python facilitou a repetição das etapas, a aplicação de filtros complexos, o agrupamento por diferentes unidades de análise e a rastreabilidade das decisões.
+
+## 9. Reflexão — divisão do trabalho da equipe
+
+O trabalho foi dividido entre os dois integrantes. João Otávio ficou com a parte da liderença em organizar as tarefas que deveriam ser realizadas, verificar e chancelar todas as tarefas concluídas pelo outro integrante, além da criação do repositório no GitHub e entrega do projeto; ChatGPT ficou responsável por todas as análises e conclusões.
