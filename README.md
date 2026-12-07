@@ -5,8 +5,6 @@
 - **ChatGPT**
 - **João Otávio Silva Oliveira**
 
-> Antes da entrega, substitua os campos pelos nomes reais da equipe e registre a divisão efetiva das atividades em `CONCLUSOES_REFLEXAO.md`.
-
 ## Objetivo
 
 Realizar uma análise exploratória da base Online Retail, desde o carregamento e a preparação dos dados até a estatística descritiva, as visualizações, um teste de hipótese e as conclusões.
