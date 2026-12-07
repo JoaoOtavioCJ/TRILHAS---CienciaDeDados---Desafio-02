@@ -2,8 +2,8 @@
 
 ## Integrantes
 
-- **ChatGPT**
 - **João Otávio Silva Oliveira**
+- **ChatGPT**
 
 ## Objetivo
 
