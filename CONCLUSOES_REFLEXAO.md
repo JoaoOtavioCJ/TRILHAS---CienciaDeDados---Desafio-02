@@ -100,24 +100,3 @@ O uso de Python tornou o processo mais reproduzível e adequado ao volume e às 
 Outra vantagem foi reunir em um fluxo documentado a preparação, os cálculos, as visualizações e o teste de hipótese. Ao alterar uma regra ou atualizar os dados, o código pode ser executado novamente, reduzindo a dependência de operações manuais e facilitando a conferência dos resultados. Bibliotecas como Matplotlib e SciPy também permitiram produzir gráficos e executar o teste de Mann–Whitney no mesmo ambiente.
 
 Planilhas continuam sendo úteis para inspeções rápidas e conferências pontuais, mas, neste desafio, o Python facilitou a repetição das etapas, a aplicação de filtros complexos, o agrupamento por diferentes unidades de análise e a rastreabilidade das decisões.
-
-## 9. Reflexão — divisão do trabalho da equipe
-
-**Atenção: completar este trecho com a divisão que realmente ocorreu. Não registrar uma distribuição hipotética como se tivesse sido executada.**
-
-Modelo para adaptar:
-
-> A equipe dividiu o trabalho de acordo com as etapas do desafio. **[Nome(s)]** ficou(ram) responsável(is) pela obtenção, inspeção e preparação dos dados; **[nome(s)]** conduziu(ziram) as análises exploratórias e as visualizações; **[nome(s)]** trabalhou(aram) na formulação das hipóteses, execução e interpretação do teste estatístico; e **[nome(s)]** organizou(aram) as conclusões, a documentação e o repositório GitHub. As decisões metodológicas e os resultados foram revisados em conjunto.
-
-Se a equipe teve outra forma de organização, substitua o modelo pela descrição fiel do que cada integrante realmente realizou. Inclua os nomes dos integrantes na versão final do README.
-
-## 10. Itens a conferir antes da entrega
-
-- [ ] Inserir os nomes de todos os integrantes no README.
-- [ ] Ajustar a descrição da divisão de trabalho para refletir a participação real de cada pessoa.
-- [ ] Manter a base original sem alterações na pasta `dados/`.
-- [ ] Garantir que os notebooks usem caminhos relativos.
-- [ ] Executar o notebook final do início ao fim, sem erros, usando “Reiniciar e executar tudo”.
-- [ ] Confirmar que gráficos e tabelas referenciados existem no repositório.
-- [ ] Revisar se o README apresenta as três perguntas e as principais conclusões.
-- [ ] Conferir o acesso ao repositório GitHub e os arquivos finais antes da submissão.
