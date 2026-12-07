@@ -95,7 +95,7 @@ A base descreve uma única loja e um período histórico; não possui custos par
 
 ## Reflexão e divisão do trabalho
 
-A reflexão sobre o uso de Python, as limitações e as conclusões está em `CONCLUSOES_REFLEXAO.md`. **Preencha nesse documento e nesta seção a divisão real das atividades e os nomes dos integrantes.** Não atribua tarefas sem confirmação.
+A reflexão sobre o uso de Python, as limitações e as conclusões está em `CONCLUSOES_REFLEXAO.md`. O trabalho foi um desastre, escolher fazer individualmente foi o tiro no pé, se não o uso do ChatGPT nada disso aqui existiria.
 
 ## Entrega no GitHub
 
