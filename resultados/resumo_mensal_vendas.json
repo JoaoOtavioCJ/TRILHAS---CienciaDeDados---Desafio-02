@@ -1,0 +1,221 @@
+{
+  "linhas_recebidas": 526052,
+  "linhas_incluidas_escopo_mercadorias": 523698,
+  "intervalo_base": {
+    "inicio": "2010-12-01 08:26:00",
+    "fim": "2011-12-09 12:50:00"
+  },
+  "exclusoes": {
+    "Serviços/frete/lançamentos administrativos": {
+      "linhas": 2321,
+      "faturamento_gbp": "394205.67"
+    },
+    "Vale-presente": {
+      "linhas": 32,
+      "faturamento_gbp": "769.14"
+    },
+    "Fatura integralmente estornada (581483)": {
+      "linhas": 1,
+      "faturamento_gbp": "168469.60"
+    }
+  },
+  "total_faturamento_mercadorias": "10078666.39",
+  "total_unidades": 5548480,
+  "total_pedidos_somando_meses": 20540,
+  "total_pedidos_distintos_global": 20540,
+  "mes_maior_faturamento": "2011-11",
+  "mes_maior_volume": "2011-11",
+  "mes_maior_pedidos": "2011-11",
+  "mes_maior_ticket": "2011-01",
+  "meses_parciais": [
+    "2010-12",
+    "2011-01",
+    "2011-04",
+    "2011-10",
+    "2011-12"
+  ],
+  "monthly": [
+    {
+      "mes": "2010-12",
+      "faturamento_gbp": 775638.36,
+      "unidades": 360604,
+      "pedidos": 1622,
+      "ticket_medio_gbp": 478.2,
+      "linhas": 41027,
+      "dias_com_transacoes": 20,
+      "primeira_data": "2010-12-01",
+      "ultima_data": "2010-12-23",
+      "dias_no_intervalo_observado": 23,
+      "dias_no_mes": 31,
+      "mes_parcial": true
+    },
+    {
+      "mes": "2011-01",
+      "faturamento_gbp": 670380.24,
+      "unidades": 395669,
+      "pedidos": 1114,
+      "ticket_medio_gbp": 601.78,
+      "linhas": 33945,
+      "dias_com_transacoes": 24,
+      "primeira_data": "2011-01-04",
+      "ultima_data": "2011-01-31",
+      "dias_no_intervalo_observado": 28,
+      "dias_no_mes": 31,
+      "mes_parcial": true
+    },
+    {
+      "mes": "2011-02",
+      "faturamento_gbp": 507799.87,
+      "unidades": 285767,
+      "pedidos": 1121,
+      "ticket_medio_gbp": 452.99,
+      "linhas": 26820,
+      "dias_com_transacoes": 24,
+      "primeira_data": "2011-02-01",
+      "ultima_data": "2011-02-28",
+      "dias_no_intervalo_observado": 28,
+      "dias_no_mes": 28,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-03",
+      "faturamento_gbp": 689833.51,
+      "unidades": 382606,
+      "pedidos": 1517,
+      "ticket_medio_gbp": 454.74,
+      "linhas": 35412,
+      "dias_com_transacoes": 27,
+      "primeira_data": "2011-03-01",
+      "ultima_data": "2011-03-31",
+      "dias_no_intervalo_observado": 31,
+      "dias_no_mes": 31,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-04",
+      "faturamento_gbp": 515377.99,
+      "unidades": 311012,
+      "pedidos": 1307,
+      "ticket_medio_gbp": 394.32,
+      "linhas": 28818,
+      "dias_com_transacoes": 21,
+      "primeira_data": "2011-04-01",
+      "ultima_data": "2011-04-28",
+      "dias_no_intervalo_observado": 28,
+      "dias_no_mes": 30,
+      "mes_parcial": true
+    },
+    {
+      "mes": "2011-05",
+      "faturamento_gbp": 739953.0,
+      "unidades": 397537,
+      "pedidos": 1719,
+      "ticket_medio_gbp": 430.46,
+      "linhas": 35857,
+      "dias_com_transacoes": 25,
+      "primeira_data": "2011-05-01",
+      "ultima_data": "2011-05-31",
+      "dias_no_intervalo_observado": 31,
+      "dias_no_mes": 31,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-06",
+      "faturamento_gbp": 737558.98,
+      "unidades": 393246,
+      "pedidos": 1569,
+      "ticket_medio_gbp": 470.08,
+      "linhas": 35589,
+      "dias_com_transacoes": 26,
+      "primeira_data": "2011-06-01",
+      "ultima_data": "2011-06-30",
+      "dias_no_intervalo_observado": 30,
+      "dias_no_mes": 30,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-07",
+      "faturamento_gbp": 688219.34,
+      "unidades": 405071,
+      "pedidos": 1517,
+      "ticket_medio_gbp": 453.67,
+      "linhas": 38265,
+      "dias_com_transacoes": 26,
+      "primeira_data": "2011-07-01",
+      "ultima_data": "2011-07-31",
+      "dias_no_intervalo_observado": 31,
+      "dias_no_mes": 31,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-08",
+      "faturamento_gbp": 724133.17,
+      "unidades": 423937,
+      "pedidos": 1386,
+      "ticket_medio_gbp": 522.46,
+      "linhas": 34186,
+      "dias_com_transacoes": 26,
+      "primeira_data": "2011-08-01",
+      "ultima_data": "2011-08-31",
+      "dias_no_intervalo_observado": 31,
+      "dias_no_mes": 31,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-09",
+      "faturamento_gbp": 1028320.38,
+      "unidades": 572546,
+      "pedidos": 1875,
+      "ticket_medio_gbp": 548.44,
+      "linhas": 48756,
+      "dias_com_transacoes": 26,
+      "primeira_data": "2011-09-01",
+      "ultima_data": "2011-09-30",
+      "dias_no_intervalo_observado": 30,
+      "dias_no_mes": 30,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-10",
+      "faturamento_gbp": 1103314.25,
+      "unidades": 624940,
+      "pedidos": 2094,
+      "ticket_medio_gbp": 526.89,
+      "linhas": 58397,
+      "dias_com_transacoes": 26,
+      "primeira_data": "2011-10-02",
+      "ultima_data": "2011-10-31",
+      "dias_no_intervalo_observado": 30,
+      "dias_no_mes": 31,
+      "mes_parcial": true
+    },
+    {
+      "mes": "2011-11",
+      "faturamento_gbp": 1452115.98,
+      "unidades": 763090,
+      "pedidos": 2864,
+      "ticket_medio_gbp": 507.02,
+      "linhas": 81851,
+      "dias_com_transacoes": 26,
+      "primeira_data": "2011-11-01",
+      "ultima_data": "2011-11-30",
+      "dias_no_intervalo_observado": 30,
+      "dias_no_mes": 30,
+      "mes_parcial": false
+    },
+    {
+      "mes": "2011-12",
+      "faturamento_gbp": 446021.32,
+      "unidades": 232455,
+      "pedidos": 835,
+      "ticket_medio_gbp": 534.16,
+      "linhas": 24775,
+      "dias_com_transacoes": 8,
+      "primeira_data": "2011-12-01",
+      "ultima_data": "2011-12-09",
+      "dias_no_intervalo_observado": 9,
+      "dias_no_mes": 31,
+      "mes_parcial": true
+    }
+  ]
+}

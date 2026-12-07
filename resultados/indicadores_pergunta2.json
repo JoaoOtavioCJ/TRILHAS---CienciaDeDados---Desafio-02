@@ -1,0 +1,19 @@
+{
+  "records_in_scope": 523698,
+  "total_revenue_gbp": 10078666.39,
+  "total_units": 5548480,
+  "total_orders": 20540,
+  "average_order_value_gbp": 490.68,
+  "peak_revenue_month": "2011-11",
+  "peak_revenue_gbp": 1452115.98,
+  "peak_units_month": "2011-11",
+  "peak_units": 763090,
+  "peak_orders_month": "2011-11",
+  "peak_orders": 2864,
+  "highest_ticket_month": "2011-01",
+  "highest_ticket_gbp": 601.78,
+  "lowest_ticket_month": "2011-04",
+  "lowest_ticket_gbp": 394.32,
+  "oct_to_nov_revenue_change_pct": 31.61,
+  "complete_months_used_for_monthly_stats": 11
+}

@@ -1,0 +1,16 @@
+{
+  "linhas_originais": 541909,
+  "duplicatas_exatas_removidas": 5268,
+  "linhas_apos_deduplicacao": 536641,
+  "cancelamentos_separados": 9251,
+  "ajustes_devolucoes_separados": 1338,
+  "linhas_na_base_tratada": 526052,
+  "itens_com_preco_zero_mantidos": 1174,
+  "clientes_ausentes_na_base_tratada": 133320,
+  "descricoes_ausentes_na_base_tratada": 592,
+  "faturas_distintas_na_base_tratada": 20726,
+  "faturas_distintas_canceladas": 3836,
+  "faturamento_bruto_linhas_validas_gbp": 10642110.8,
+  "data_inicial": "2010-12-01 08:26:00",
+  "data_final": "2011-12-09 12:50:00"
+}

@@ -1,0 +1,18 @@
+{
+  "linhas_base_tratada": 526052,
+  "linhas_mercadorias_elegiveis": 523698,
+  "faturamento_mercadorias_gbp": 10078666.39,
+  "codigos_item": 3928,
+  "top10_participacao_pct": 8.434683589125127,
+  "mes_pico_faturamento": "2011-11",
+  "faturamento_mes_pico_gbp": 1452115.98,
+  "pedidos_periodo": 20540,
+  "clientes_reino_unido": 3917,
+  "clientes_alemanha": 94,
+  "mann_whitney_U": 136802.0,
+  "mann_whitney_p_valor": 2.018501782874245e-05,
+  "alpha": 0.05,
+  "cliffs_delta_uk_menos_alemanha": -0.25691068392549665,
+  "p_valor_sensibilidade": 2.052223490480129e-05,
+  "decisao": "rejeitar H0"
+}

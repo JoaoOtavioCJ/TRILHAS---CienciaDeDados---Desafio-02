@@ -1,0 +1,21 @@
+{
+  "pergunta": "Existe diferença estatisticamente significativa na distribuição do ticket médio de mercadorias por cliente entre Reino Unido e Alemanha?",
+  "unidade_analise": "cliente",
+  "escopo": "mercadorias elegíveis conforme Perguntas 1 e 2; itens gratuitos mantidos",
+  "n_reino_unido": 3917,
+  "n_alemanha": 94,
+  "media_reino_unido_gbp": 369.89622785396983,
+  "media_alemanha_gbp": 555.580878701702,
+  "mediana_reino_unido_gbp": 279.12909091,
+  "mediana_alemanha_gbp": 368.1865,
+  "U_reino_unido": 136802.0,
+  "p_valor_bilateral": 2.018501782874245e-05,
+  "alpha": 0.05,
+  "cliffs_delta_reino_unido_menos_alemanha": -0.25691068392549665,
+  "probabilidade_alemanha_superior_com_meio_empate": 0.6284553419627483,
+  "mediana_alemanha_menos_reino_unido_gbp": 89.05740909000002,
+  "p_valor_sensibilidade_sem_pedidos_zero": 2.052223490480129e-05,
+  "n_reino_unido_sensibilidade": 3916,
+  "n_alemanha_sensibilidade": 94,
+  "decisao": "rejeitar H0"
+}
